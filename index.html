@@ -7,7 +7,7 @@
   <meta name="description" content="Sitio web oficial del ministerio infantil Rey Kids de La Casa del Rey. Estamos armando pieza por pieza un espacio para niños, familias y voluntarios.">
   <meta name="robots" content="index, follow">
   <meta name="color-scheme" content="light">
-  <meta name="theme-color" content="#fdf1e6">
+  <meta name="theme-color" content="#fa5e2f">
 
   <!-- Open Graph / Redes sociales -->
   <meta property="og:locale" content="es_LA">
@@ -22,11 +22,12 @@
   <!-- Google Fonts variables (solo pesos utilizados para carga mínima) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Inter:opsz,wght@14..32,400;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grandstander:wght@700;800&family=Inter:opsz,wght@14..32,400;500;600;700;800&display=swap">
 
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="manifest" href="site.webmanifest">
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/tilt.js" defer></script>
 
   <!-- Datos estructurados (SEO) -->
   <script type="application/ld+json">
@@ -46,7 +47,7 @@
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="./" aria-label="Inicio de Rey Kids">
-        <img class="brand-icon" src="assets/favicon.svg" alt="" width="44" height="44" decoding="async">
+        <img class="brand-icon" src="assets/favicon.svg" alt="" width="40" height="40" decoding="async">
         <span class="brand-text">
           <span class="brand-name nowrap">Rey&nbsp;<span class="brand-name-accent">Kids</span></span>
           <span class="brand-church">La&nbsp;Casa&nbsp;del&nbsp;Rey</span>
@@ -61,72 +62,130 @@
 
   <main id="contenido" class="site-main">
     <div class="container">
-      <!-- Hero ilustrado: personaje modular LEGO en risografía superpuesta -->
+      <!-- Hero póster naranja + lámina risográfica + piezas LEGO 3D reales -->
       <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-scene" aria-hidden="true">
-          <svg width="380" height="220" viewBox="0 0 380 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <!-- Piezas sueltas a la izquierda (bloque LEGO ocre + círculo lila) -->
-            <g class="scene-float-left">
-              <rect class="riso" x="34" y="150" width="44" height="22" rx="3" fill="#F0A72B" transform="rotate(-12 56 161)"/>
-              <rect class="riso" x="40" y="143" width="11" height="7" rx="2" fill="#F0A72B" transform="rotate(-12 56 161)"/>
-              <rect class="riso" x="59" y="143" width="11" height="7" rx="2" fill="#F0A72B" transform="rotate(-12 56 161)"/>
-              <circle class="riso" cx="76" cy="170" r="14" fill="#E292E8"/>
-              <path d="M24 146L17 139M32 138L28 129" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/>
-            </g>
+        <div class="hero-stage" data-hero-stage aria-hidden="true">
+          <!-- Pieza LEGO 3D superior izquierda (Azul Rey 1x2) -->
+          <div class="brick3d-wrap brick3d-wrap--tl">
+            <div class="lego-3d lego-3d--royal">
+              <div class="lego-face lego-face--top">
+                <span class="lego-stud-3d"></span>
+                <span class="lego-stud-3d"></span>
+              </div>
+              <div class="lego-face lego-face--front"></div>
+              <div class="lego-face lego-face--back"></div>
+              <div class="lego-face lego-face--left"></div>
+              <div class="lego-face lego-face--right"></div>
+              <div class="lego-face lego-face--bottom"></div>
+            </div>
+          </div>
 
-            <!-- Piezas sueltas a la derecha (arco salvia + bloque naranja Rey Kids) -->
-            <g class="scene-float-right">
-              <path class="riso" d="M294 176C294 152 318 144 334 158" stroke="#66AA7B" stroke-width="18" stroke-linecap="butt"/>
-              <rect class="riso" x="304" y="160" width="42" height="22" rx="3" fill="#FA5E2F" transform="rotate(9 325 171)"/>
-              <rect class="riso" x="311" y="153" width="11" height="7" rx="2" fill="#FA5E2F" transform="rotate(9 325 171)"/>
-              <rect class="riso" x="329" y="153" width="11" height="7" rx="2" fill="#FA5E2F" transform="rotate(9 325 171)"/>
-              <path d="M352 152L360 146M356 162L365 160" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/>
-            </g>
+          <!-- Pieza LEGO 3D inferior izquierda (Ocre 1x1) -->
+          <div class="brick3d-wrap brick3d-wrap--bl">
+            <div class="lego-3d lego-3d--ochre">
+              <div class="lego-face lego-face--top">
+                <span class="lego-stud-3d"></span>
+              </div>
+              <div class="lego-face lego-face--front"></div>
+              <div class="lego-face lego-face--back"></div>
+              <div class="lego-face lego-face--left"></div>
+              <div class="lego-face lego-face--right"></div>
+              <div class="lego-face lego-face--bottom"></div>
+            </div>
+          </div>
 
-            <!-- PERSONAJE MODULAR LEGO (formas geométricas en multiply + tinta negra expresiva) -->
-            <g class="scene-wave">
-              <path class="riso" d="M214 96C222 84 234 86 238 78C242 68 254 70 258 60C262 52 270 50 274 44" stroke="#2454E8" stroke-width="26" stroke-linecap="round"/>
-              <path d="M273 46L271 31C271 28 275 28 276 31L278 39L281 26C282 23 286 24 285 27L283 38L289 29C291 26 294 29 292 32L286 42L294 37C297 35 299 39 296 41L285 50C281 53 275 52 273 46Z" fill="#FDF1E6" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
-              <path d="M262 24L259 18M298 25L304 21M302 35L309 35" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
-            </g>
+          <!-- Pieza LEGO 3D superior derecha (Verde Salvia 1x2) -->
+          <div class="brick3d-wrap brick3d-wrap--tr">
+            <div class="lego-3d lego-3d--sage">
+              <div class="lego-face lego-face--top">
+                <span class="lego-stud-3d"></span>
+                <span class="lego-stud-3d"></span>
+              </div>
+              <div class="lego-face lego-face--front"></div>
+              <div class="lego-face lego-face--back"></div>
+              <div class="lego-face lego-face--left"></div>
+              <div class="lego-face lego-face--right"></div>
+              <div class="lego-face lego-face--bottom"></div>
+            </div>
+          </div>
 
-            <path class="riso" d="M148 94C116 90 108 124 134 140" stroke="#66AA7B" stroke-width="22" stroke-linecap="butt"/>
-            <path d="M132 135C124 142 124 154 132 160C134 162 137 159 135 156L132 151L139 156C141 158 144 155 141 152L135 147L143 149C146 149 147 146 144 144L135 140Z" fill="#FDF1E6" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
+          <!-- Pieza LEGO 3D inferior derecha (Lila 1x1) -->
+          <div class="brick3d-wrap brick3d-wrap--br">
+            <div class="lego-3d lego-3d--lilac">
+              <div class="lego-face lego-face--top">
+                <span class="lego-stud-3d"></span>
+              </div>
+              <div class="lego-face lego-face--front"></div>
+              <div class="lego-face lego-face--back"></div>
+              <div class="lego-face lego-face--left"></div>
+              <div class="lego-face lego-face--right"></div>
+              <div class="lego-face lego-face--bottom"></div>
+            </div>
+          </div>
 
-            <rect class="riso" x="142" y="132" width="38" height="62" rx="3" fill="#2454E8"/>
-            <rect class="riso" x="184" y="128" width="42" height="66" rx="3" fill="#FA5E2F" transform="rotate(-7 205 161)"/>
-            <ellipse class="riso" cx="182" cy="128" rx="32" ry="24" fill="#E292E8"/>
+          <!-- Lámina crema 3D que preserva el efecto risografía multiply del personaje -->
+          <div class="hero-sticker" data-tilt data-tilt-max="5">
+            <svg width="380" height="220" viewBox="0 0 380 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <g class="scene-float-left">
+                <rect class="riso" x="34" y="150" width="44" height="22" rx="3" fill="#F0A72B" transform="rotate(-12 56 161)"/>
+                <rect class="riso" x="40" y="143" width="11" height="7" rx="2" fill="#F0A72B" transform="rotate(-12 56 161)"/>
+                <rect class="riso" x="59" y="143" width="11" height="7" rx="2" fill="#F0A72B" transform="rotate(-12 56 161)"/>
+                <circle class="riso" cx="76" cy="170" r="14" fill="#E292E8"/>
+                <path d="M24 146L17 139M32 138L28 129" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/>
+              </g>
 
-            <rect class="riso" x="144" y="84" width="76" height="36" rx="4" fill="#F0A72B" transform="rotate(-3 182 102)"/>
-            <rect class="riso" x="152" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
-            <rect class="riso" x="175" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
-            <rect class="riso" x="198" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
+              <g class="scene-float-right">
+                <path class="riso" d="M294 176C294 152 318 144 334 158" stroke="#66AA7B" stroke-width="18" stroke-linecap="butt"/>
+                <rect class="riso" x="304" y="160" width="42" height="22" rx="3" fill="#FA5E2F" transform="rotate(9 325 171)"/>
+                <rect class="riso" x="311" y="153" width="11" height="7" rx="2" fill="#FA5E2F" transform="rotate(9 325 171)"/>
+                <rect class="riso" x="329" y="153" width="11" height="7" rx="2" fill="#FA5E2F" transform="rotate(9 325 171)"/>
+                <path d="M352 152L360 146M356 162L365 160" stroke="#141414" stroke-width="1.9" stroke-linecap="round"/>
+              </g>
 
-            <rect class="riso" x="164" y="42" width="34" height="32" rx="11" fill="#FA5E2F" opacity="0.88"/>
-            <rect class="riso" x="174" y="34" width="14" height="8" rx="2.5" fill="#FA5E2F" opacity="0.88"/>
+              <g class="scene-wave">
+                <path class="riso" d="M214 96C222 84 234 86 238 78C242 68 254 70 258 60C262 52 270 50 274 44" stroke="#2454E8" stroke-width="26" stroke-linecap="round"/>
+                <path d="M273 46L271 31C271 28 275 28 276 31L278 39L281 26C282 23 286 24 285 27L283 38L289 29C291 26 294 29 292 32L286 42L294 37C297 35 299 39 296 41L285 50C281 53 275 52 273 46Z" fill="#FFFBF6" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
+                <path d="M262 24L259 18M298 25L304 21M302 35L309 35" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
 
-            <path d="M168 35L171 23L177 29L181 20L185 29L191 23L194 35H168Z" fill="#F0A72B" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
+              <path class="riso" d="M148 94C116 90 108 124 134 140" stroke="#66AA7B" stroke-width="22" stroke-linecap="butt"/>
+              <path d="M132 135C124 142 124 154 132 160C134 162 137 159 135 156L132 151L139 156C141 158 144 155 141 152L135 147L143 149C146 149 147 146 144 144L135 140Z" fill="#FFFBF6" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
 
-            <rect x="169" y="51" width="10" height="8" rx="2.5" fill="#FDF1E6" stroke="#2454E8" stroke-width="1.9"/>
-            <rect x="183" y="51" width="10" height="8" rx="2.5" fill="#FDF1E6" stroke="#2454E8" stroke-width="1.9"/>
-            <line x1="179" y1="55" x2="183" y2="55" stroke="#2454E8" stroke-width="1.9"/>
-            <circle cx="174" cy="55" r="1.4" fill="#141414"/>
-            <circle cx="188" cy="55" r="1.4" fill="#141414"/>
-            <path d="M177 63C179 66 183 66 185 63" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+              <rect class="riso" x="142" y="132" width="38" height="62" rx="3" fill="#2454E8"/>
+              <rect class="riso" x="184" y="128" width="42" height="66" rx="3" fill="#FA5E2F" transform="rotate(-7 205 161)"/>
+              <ellipse class="riso" cx="182" cy="128" rx="32" ry="24" fill="#E292E8"/>
 
-            <g transform="translate(128 184)">
-              <path d="M2 14C2 6 12 2 24 2H46V14H2Z" fill="#141414"/>
-              <path d="M2 14H46V17H2Z" fill="#FDF1E6" stroke="#141414" stroke-width="1.8"/>
-              <path d="M20 4L23 11M26 4L29 11" stroke="#FDF1E6" stroke-width="1.8" stroke-linecap="round"/>
-            </g>
-            <g transform="translate(194 182) rotate(-6)">
-              <path d="M2 14V2H24C36 2 46 6 46 14H2Z" fill="#141414"/>
-              <path d="M2 14H46V17H2Z" fill="#FDF1E6" stroke="#141414" stroke-width="1.8"/>
-              <path d="M20 4L17 11M26 4L23 11" stroke="#FDF1E6" stroke-width="1.8" stroke-linecap="round"/>
-            </g>
+              <rect class="riso" x="144" y="84" width="76" height="36" rx="4" fill="#F0A72B" transform="rotate(-3 182 102)"/>
+              <rect class="riso" x="152" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
+              <rect class="riso" x="175" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
+              <rect class="riso" x="198" y="77" width="14" height="8" rx="2" fill="#F0A72B" transform="rotate(-3 182 102)"/>
 
-            <path d="M88 202L96 198L102 203L110 201H272L279 198L285 202L292 201" stroke="#141414" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
-          </svg>
+              <rect class="riso" x="164" y="42" width="34" height="32" rx="11" fill="#FA5E2F" opacity="0.88"/>
+              <rect class="riso" x="174" y="34" width="14" height="8" rx="2.5" fill="#FA5E2F" opacity="0.88"/>
+
+              <path d="M168 35L171 23L177 29L181 20L185 29L191 23L194 35H168Z" fill="#F2AD2E" stroke="#141414" stroke-width="1.9" stroke-linejoin="round"/>
+
+              <rect x="169" y="51" width="10" height="8" rx="2.5" fill="#FFFBF6" stroke="#2454E8" stroke-width="1.9"/>
+              <rect x="183" y="51" width="10" height="8" rx="2.5" fill="#FFFBF6" stroke="#2454E8" stroke-width="1.9"/>
+              <line x1="179" y1="55" x2="183" y2="55" stroke="#2454E8" stroke-width="1.9"/>
+              <circle cx="174" cy="55" r="1.4" fill="#141414"/>
+              <circle cx="188" cy="55" r="1.4" fill="#141414"/>
+              <path d="M177 63C179 66 183 66 185 63" stroke="#141414" stroke-width="1.8" stroke-linecap="round"/>
+
+              <g transform="translate(128 184)">
+                <path d="M2 14C2 6 12 2 24 2H46V14H2Z" fill="#141414"/>
+                <path d="M2 14H46V17H2Z" fill="#FFFBF6" stroke="#141414" stroke-width="1.8"/>
+                <path d="M20 4L23 11M26 4L29 11" stroke="#FFFBF6" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+              <g transform="translate(194 182) rotate(-6)">
+                <path d="M2 14V2H24C36 2 46 6 46 14H2Z" fill="#141414"/>
+                <path d="M2 14H46V17H2Z" fill="#FFFBF6" stroke="#141414" stroke-width="1.8"/>
+                <path d="M20 4L17 11M26 4L23 11" stroke="#FFFBF6" stroke-width="1.8" stroke-linecap="round"/>
+              </g>
+
+              <path d="M88 202L96 198L102 203L110 201H272L279 198L285 202L292 201" stroke="#141414" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </div>
         </div>
 
         <p class="hero-eyebrow">
@@ -139,7 +198,7 @@
 
         <h1 id="hero-title" class="hero-title">
           Estamos armando algo grande en
-          <span class="hero-brand-highlight">Rey&nbsp;<span class="hero-brand-orange">Kids</span></span>
+          <span class="hero-brand-tile">Rey&nbsp;<span class="hero-brand-orange">Kids</span></span>
         </h1>
 
         <p class="hero-lead">
@@ -148,12 +207,12 @@
         </p>
       </section>
 
-      <!-- Tarjetas modulares tipo bloques LEGO (base lista para crecer por secciones) -->
+      <!-- Tarjetas modulares tipo bloques LEGO 3D -->
       <section class="roadmap" aria-labelledby="roadmap-heading">
         <h2 id="roadmap-heading" class="roadmap-heading">Piezas que estamos construyendo</h2>
 
         <div class="roadmap-grid">
-          <article class="brick-card brick-card--orange">
+          <article class="brick-card brick-card--royal" data-tilt data-tilt-max="4">
             <div class="brick-studs" aria-hidden="true">
               <span class="brick-stud"></span>
               <span class="brick-stud"></span>
@@ -179,7 +238,7 @@
             </p>
           </article>
 
-          <article class="brick-card brick-card--royal">
+          <article class="brick-card brick-card--ochre" data-tilt data-tilt-max="4">
             <div class="brick-studs" aria-hidden="true">
               <span class="brick-stud"></span>
               <span class="brick-stud"></span>
@@ -203,7 +262,7 @@
             </p>
           </article>
 
-          <article class="brick-card brick-card--ochre">
+          <article class="brick-card brick-card--sage" data-tilt data-tilt-max="4">
             <div class="brick-studs" aria-hidden="true">
               <span class="brick-stud"></span>
               <span class="brick-stud"></span>
@@ -232,41 +291,43 @@
     </div>
   </main>
 
-  <!-- Pie de página con franja modular de bloques superpuestos -->
+  <!-- Pie de página sobre placa crema para mantener mezcla risográfica y legibilidad -->
   <footer class="site-footer">
     <div class="container">
-      <svg class="footer-blocks" width="560" height="44" viewBox="0 0 560 44" fill="none" aria-hidden="true">
-        <rect class="riso" x="72" y="16" width="82" height="20" rx="3" fill="#2454E8"/>
-        <rect class="riso" x="82" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
-        <rect class="riso" x="106" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
-        <rect class="riso" x="130" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+      <div class="footer-plate">
+        <svg class="footer-blocks" width="560" height="44" viewBox="0 0 560 44" fill="none" aria-hidden="true">
+          <rect class="riso" x="72" y="16" width="82" height="20" rx="3" fill="#2454E8"/>
+          <rect class="riso" x="82" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+          <rect class="riso" x="106" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+          <rect class="riso" x="130" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
 
-        <rect class="riso" x="142" y="12" width="76" height="24" rx="3" fill="#FA5E2F"/>
-        <rect class="riso" x="154" y="7" width="14" height="5" rx="1.5" fill="#FA5E2F"/>
-        <rect class="riso" x="190" y="7" width="14" height="5" rx="1.5" fill="#FA5E2F"/>
+          <rect class="riso" x="142" y="12" width="76" height="24" rx="3" fill="#FA5E2F"/>
+          <rect class="riso" x="154" y="7" width="14" height="5" rx="1.5" fill="#FA5E2F"/>
+          <rect class="riso" x="190" y="7" width="14" height="5" rx="1.5" fill="#FA5E2F"/>
 
-        <circle class="riso" cx="236" cy="24" r="14" fill="#F0A72B"/>
+          <circle class="riso" cx="236" cy="24" r="14" fill="#F0A72B"/>
 
-        <rect class="riso" x="246" y="16" width="84" height="20" rx="3" fill="#66AA7B"/>
-        <rect class="riso" x="260" y="11" width="14" height="5" rx="1.5" fill="#66AA7B"/>
-        <rect class="riso" x="302" y="11" width="14" height="5" rx="1.5" fill="#66AA7B"/>
+          <rect class="riso" x="246" y="16" width="84" height="20" rx="3" fill="#66AA7B"/>
+          <rect class="riso" x="260" y="11" width="14" height="5" rx="1.5" fill="#66AA7B"/>
+          <rect class="riso" x="302" y="11" width="14" height="5" rx="1.5" fill="#66AA7B"/>
 
-        <rect class="riso" x="320" y="13" width="74" height="23" rx="3" fill="#E292E8"/>
-        <rect class="riso" x="334" y="8" width="14" height="5" rx="1.5" fill="#E292E8"/>
-        <rect class="riso" x="366" y="8" width="14" height="5" rx="1.5" fill="#E292E8"/>
+          <rect class="riso" x="320" y="13" width="74" height="23" rx="3" fill="#E292E8"/>
+          <rect class="riso" x="334" y="8" width="14" height="5" rx="1.5" fill="#E292E8"/>
+          <rect class="riso" x="366" y="8" width="14" height="5" rx="1.5" fill="#E292E8"/>
 
-        <rect class="riso" x="384" y="16" width="86" height="20" rx="3" fill="#2454E8"/>
-        <rect class="riso" x="398" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
-        <rect class="riso" x="424" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
-        <rect class="riso" x="448" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+          <rect class="riso" x="384" y="16" width="86" height="20" rx="3" fill="#2454E8"/>
+          <rect class="riso" x="398" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+          <rect class="riso" x="424" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
+          <rect class="riso" x="448" y="11" width="14" height="5" rx="1.5" fill="#2454E8"/>
 
-        <path d="M40 38L48 35L54 39L62 38H498L506 35L512 39L520 38" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
+          <path d="M40 38L48 35L54 39L62 38H498L506 35L512 39L520 38" stroke="#141414" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
 
-      <p class="footer-text">
-        <span class="footer-strong footer-brand nowrap">Rey&nbsp;<span class="footer-brand-orange">Kids</span></span><span class="footer-sep" aria-hidden="true">&middot;</span>Ministerio Infantil de
-        <span class="footer-strong nowrap">La&nbsp;Casa&nbsp;del&nbsp;Rey</span>
-      </p>
+        <p class="footer-text">
+          <span class="footer-strong footer-brand nowrap">Rey&nbsp;<span class="footer-brand-orange">Kids</span></span><span class="footer-sep" aria-hidden="true">&middot;</span>Ministerio Infantil de
+          <span class="footer-strong nowrap">La&nbsp;Casa&nbsp;del&nbsp;Rey</span>
+        </p>
+      </div>
     </div>
   </footer>
 </body>

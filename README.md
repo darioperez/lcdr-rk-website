@@ -1,23 +1,18 @@
 # Rey Kids · La Casa del Rey
 
-Sitio web inicial (placeholder) para el ministerio infantil **Rey Kids** de **La Casa del Rey**, con una estética editorial de piezas modulares inspirada en **LEGO** y en la ilustración geométrica con superposición tipo risografía.
+Sitio web inicial (placeholder) para el ministerio infantil **Rey Kids** de **La Casa del Rey**, con fondo en el naranja oficial de marca (`#FA5E2F`), estética editorial de risografía modular y componentes **LEGO 3D táctiles**.
 
-Está construido con HTML y CSS puros (sin JavaScript ni pasos de compilación) para cargar de forma instantánea y escalar con facilidad.
+Está construido con HTML, CSS 3D puro y un micro-script opcional sin dependencias (~1 KB) para cargar de forma instantánea y escalar con facilidad.
 
 ## Estructura del proyecto
 
-- `index.html`: página principal semántica (jerarquía `h1 -> h2 -> h3`, enlace *skip-link*, metadatos Open Graph/Twitter y datos estructurados JSON-LD).
-- `css/styles.css`: estilos con variables CSS (`:root`), colores oficiales de marca (naranja `#FA5E2F` y azul rey `#2454E8` con variantes WCAG AA para texto), métricas de fuente *fallback* para evitar saltos de diseño (CLS), soporte `prefers-reduced-motion`, `forced-colors` e impresión.
+- `index.html`: página principal semántica (jerarquía `h1 -> h2 -> h3`, *skip-link*, piezas LEGO 3D, lámina risográfica, metadatos Open Graph/Twitter y JSON-LD).
+- `css/styles.css`: sistema visual sobre lienzo `#FA5E2F` con superficies crema (`#FFFBF6`), bloques LEGO 3D en CSS (`preserve-3d`), pivotes biselados, tarjetas extruidas, fuentes con *fallback* calibrado (CLS ~ 0) y soporte `prefers-reduced-motion`, `forced-colors` e impresión.
+- `js/tilt.js`: micro-inclinación 3D sutil al cursor (~35 líneas de JS vanilla `defer`), desactivada automáticamente en pantallas táctiles o con `prefers-reduced-motion`.
 - `assets/favicon.svg`: ícono vectorial ligero para pestaña, encabezado y manifiesto.
 - `site.webmanifest` y `robots.txt`: manifiesto web y directivas básicas para buscadores.
 - `.editorconfig` y `.gitignore`: configuración base del repositorio.
 
 ## Cómo verlo en tu computadora
 
-Puedes abrir `index.html` directamente en tu navegador, o levantarlo con un servidor local rápido (por ejemplo, `python -m http.server 4173` o `npx serve .`).
-
-## Cómo ir desarrollándolo
-
-1. **Identidad visual**: ajusta los tokens en `:root` dentro de `css/styles.css` o reemplaza `assets/favicon.svg` cuando tengas el logotipo final.
-2. **Contenido**: agrega navegación en `<header>`, secciones nuevas dentro de `<main>` o enlaces de contacto y horarios en el pie de página.
-3. **Despliegue**: funciona sin paso de build en GitHub Pages, Cloudflare Pages, Netlify o Vercel.
+Puedes abrir `index.html` directamente en tu navegador, o levantarlo con un servidor local rápido (`python -m http.server 4173` o `npx serve .`).
