@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="16" fill="#FDF1E6"/>
+  <!-- Pieza modular azul rey con pivotes -->
+  <rect x="12" y="20" width="26" height="30" rx="4" fill="#2454E8" style="mix-blend-mode:multiply"/>
+  <rect x="16" y="14" width="8" height="6" rx="2" fill="#2454E8" style="mix-blend-mode:multiply"/>
+  <rect x="27" y="14" width="8" height="6" rx="2" fill="#2454E8" style="mix-blend-mode:multiply"/>
+  <!-- Pieza modular naranja Rey Kids superpuesta (efecto risografía) -->
+  <rect x="26" y="28" width="26" height="22" rx="4" fill="#FA5E2F" style="mix-blend-mode:multiply"/>
+  <rect x="30" y="22" width="8" height="6" rx="2" fill="#FA5E2F" style="mix-blend-mode:multiply"/>
+  <rect x="41" y="22" width="8" height="6" rx="2" fill="#FA5E2F" style="mix-blend-mode:multiply"/>
+  <!-- Acento circular amarillo -->
+  <circle cx="44" cy="15" r="5" fill="#F2AD2E" style="mix-blend-mode:multiply"/>
+  <!-- Trazo fino de tinta -->
+  <path d="M10 53H54" stroke="#141414" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

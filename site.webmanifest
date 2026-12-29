@@ -1,0 +1,17 @@
+{
+  "name": "Rey Kids · La Casa del Rey",
+  "short_name": "Rey Kids",
+  "description": "Sitio web oficial del ministerio infantil Rey Kids de La Casa del Rey.",
+  "lang": "es",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#fdf1e6",
+  "theme_color": "#fdf1e6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
